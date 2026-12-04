@@ -35,4 +35,4 @@ A trained model file is included with the project. You can load it directly to p
 ## Thank You
 
 
-**Umamaheshwara Reddy**
+**BY UMAMAHESHWARA REDDY**
